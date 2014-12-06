@@ -11,7 +11,7 @@ To build olecfmount see [Building](https://github.com/libyal/libolecf/wiki/Build
 # Mounting
 To mount an OLECF file:
 ```
-olecfmountNone Text.doc /mnt/olecffile/
+olecfmount Text.doc /mnt/olecffile/
 ```
 
 This will expose directories and files that provide the items contained in the OLECF file.
@@ -43,13 +43,13 @@ user_allow_other
 
 Pass "allow_root" to the fuse sub system using the olecfmount -X option:
 ```
-olecfmount -X allow_rootNone Text.doc /mnt/olecffile/
+olecfmount -X allow_root Text.doc /mnt/olecffile/
 ```
 
 ## Windows
 To mount an OLECF file on Windows:
 ```
-olecfmountNone Text.doc x:
+olecfmount Text.doc x:
 ```
 
 At the moment the olecfmount keeps a hold on the console.
