@@ -4,14 +4,12 @@ The OLE 2 Compound File format is used to store certain versions of Microsoft Of
 
 Project information:
 
+
 * Status: alpha
 * Licence: LGPLv3+
 
-Work in progress:
-
-* Python 3 support
-
 Planned:
+
 
 * Multi-threading support
 
