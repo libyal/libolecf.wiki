@@ -12,7 +12,7 @@ To build olecfmount see [Building](https://github.com/libyal/libolecf/wiki/Build
 # Mounting
 To mount an OLECF file:
 ```
-olecfmount Text.doc /mnt/fuse/
+olecfmount Text.doc /mnt/fuse
 ```
 
 This will expose directories and files that provide the items contained in the OLECF file.
@@ -28,7 +28,7 @@ No sub system to mount OLECF.
 That means fuse was not detected when building the olecftools, check if you have fuse-dev installed and if ./configure is able to detect it.
 The last part of the ./configure output shows you this in an overview.
 
-## Why is /mnt/fuse/ not accessible as root
+## Why is /mnt/fuse not accessible as root
 By default fuse prevents root access to the mount point when an OLECF file is mounted.
 To enable this functionality first check the fuse documentation.
 
@@ -44,7 +44,7 @@ user_allow_other
 
 Pass "allow_root" to the fuse sub system using the olecfmount -X option:
 ```
-olecfmount -X allow_root Text.doc /mnt/fuse/
+olecfmount -X allow_root Text.doc /mnt/fuse
 ```
 
 ## Windows
@@ -61,14 +61,14 @@ X:\^x05SummaryInformation
 ```
 
 # Unmounting
-You can unmount /mnt/fuse/ using umount:
+You can unmount /mnt/fuse using umount:
 ```
-umount /mnt/fuse/
+umount /mnt/fuse
 ```
 
 Or fusermount:
 ```
-fusermount -u /mnt/fuse/
+fusermount -u /mnt/fuse
 ```
 
 ## Windows
