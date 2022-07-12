@@ -15,5 +15,5 @@ For more information see:
 
 * [How to build from source](https://github.com/libyal/libolecf/wiki/Building)
 * [Downloads](https://github.com/libyal/libolecf/releases)
-* [Documentation](https://github.com/libyal/libolecf/tree/master/documentation)
+* [Documentation](https://github.com/libyal/libolecf/tree/main/documentation)
 
